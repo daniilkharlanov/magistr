@@ -1,0 +1,90 @@
+.header_wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.logo_text {
+  padding: 0px 0px;
+  font-size: 20px;
+  font-weight: bold;
+  width: 215px;
+  height: 55px;
+  margin-bottom: 4px;
+  text-align: center;
+  color: #5781ab;
+}
+
+hr {
+  width: 100%;
+  opacity: 30%;
+}
+
+.logo_img {
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+.contacts {
+  display: flex;
+  gap: 45px;
+  align-items: center;
+}
+
+.hero_img {
+  display: block;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contacts_info {
+  display: flex;
+  gap: 20px;
+}
+
+.fidback {
+  width: 140px;
+  height: 40px;
+  background-color: #5781ab;
+  color: white;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 188px;
+}
+
+.menu_list {
+  display: flex;
+  gap: 20px;
+  color: black;
+}
+
+.menu_list a {
+  color: black;
+}
+
+.in_left {
+  background-color: #5781ab;
+  flex-shrink: 0; 
+  width: 70px;
+  height: 70px;
+  margin: 315px 200px 315px 0px;
+}
+.info {
+  margin-top: 105px;
+}
+.in_right {
+  background-color: #5781ab;
+  flex-shrink: 0; 
+  width: 70px;
+  height: 70px;
+  margin-left: 720px;
+  margin-top: 315px;
+}
